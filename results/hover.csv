@@ -1,0 +1,10 @@
+method,neighbour_taps_per_s,random_mixes,hovers,fooled_fraction,sd_between_mixes,false_per_min
+camera_only,any,1,33,0.909,,65.2
+matched,0.5,8,33,0.163,0.069,4.9
+matched,1,8,33,0.250,0.027,7.6
+matched,2,8,33,0.402,0.053,14.1
+matched,4,8,33,0.587,0.043,27.7
+loose,0.5,8,33,0.413,0.079,13.9
+loose,1,8,33,0.561,0.054,20.9
+loose,2,8,33,0.814,0.041,42.0
+loose,4,8,33,0.943,0.041,73.8
